@@ -1,3 +1,8 @@
+## 2026-12-03 (02:00 curator run)
+
+- Refreshed signed CDN tokens for 47 tvmalay channels via headless CDP re-capture; all verified ok.
+- No additions, no removals, no dead channels — thirty-fourth clean run in a row.
+- 47 channels ok. Football 8, news 11, radio 13, malaysia 17, stable 6.
 ## 2026-12-02 (02:00 curator run)
 
 - Refreshed signed CDN tokens for 47 tvmalay channels via headless CDP re-capture; all verified ok.
