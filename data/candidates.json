@@ -6,9 +6,5 @@
   {
     "page": "https://tvmalay.my/euronews/",
     "error": "HTTP Error 404: Not Found"
-  },
-  {
-    "page": "https://tvmalay.my/ikim-fm/",
-    "error": "IncompleteRead(0 bytes read)"
   }
 ]
